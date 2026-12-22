@@ -1,2 +1,2 @@
 # macro-models
-help me with econ
+Made to help me understand macro
